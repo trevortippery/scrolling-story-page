@@ -1,0 +1,141 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding-top: 83px;
+}
+
+header {
+  overflow: visible;
+}
+
+a {
+  text-decoration: none;
+  color: brown;
+}
+
+a:hover {
+  filter: brightness(80%);
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  background-color: white;
+  width: 100%;
+  padding-left: 3rem;
+  transition: border-bottom 1s ease-in;
+  z-index: 2;
+}
+
+.navbar.scrolled {
+  border-bottom: 1px solid gray;
+}
+
+.intro {
+  text-align: center;
+}
+
+.otter-one {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 2rem;
+}
+
+.otter-one p {
+  margin-left: 100px;
+}
+
+.otter-image {
+  position: sticky;
+  top: 83px;
+  align-self: flex-start;
+  z-index: 1;
+}
+
+.otter-image img {
+  width: 460px;
+  height: auto;
+  max-height: 80vh;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;
+}
+
+.otter-text {
+  flex: 1;
+  margin-left: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  margin-bottom: 350px;
+  font-size: 4rem;
+}
+
+.otter-text.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.otter-text.hidden {
+  opacity: 0;
+  transform: translateY(-100px);
+}
+
+.divider {
+  height: 100vh;
+}
+
+.otter-two {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.otter-two .otter-two-image {
+  position: sticky;
+  top: 83px;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.otter-two .otter-two-image img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  grid-area: 1 / 1;
+}
+
+.otter-two .otter-two-image p {
+  grid-area: 1 / 1;
+  z-index: 2;
+  color: white;
+  font-size: 3rem;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.otter-two .otter-two-image p.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
